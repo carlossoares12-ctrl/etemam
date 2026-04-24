@@ -1,0 +1,19 @@
+@file:JvmName("JDoodle")
+fun main() {
+    print("Digite a idade: ")
+    val idade = readln().toInt()
+    
+    
+    if(idade != null && idade >= 1) {
+        val categoria = when (idade) {
+            in 0..12 -> "Criança"
+            in 13..17 -> "Adolescente"
+            in 18..64 -> "Adulto"
+            else -> "Idoso"
+        }
+        println("Classificação: $categoria")
+    } else {
+        println("Idade inválida. Digite um número inteiro positivo.")
+    }
+    }
+    
